@@ -11,7 +11,7 @@
 **Établissement :** École Supérieure Mohammed VI d’Ingénieurs en Sciences de la Santé (UM6SS, Dakhla)
 **Module :** Systèmes d’exploitation et architecture des ordinateurs, 2026–2027
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-SAHIB%20Moad-0A66C2)](https://www.linkedin.com/in/VOTRE-IDENTIFIANT)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-SAHIB%20Moad-0A66C2)](https://www.linkedin.com/in/sahib-moad)
 
 ---
 
@@ -137,8 +137,6 @@ bash scripts/run_step5.sh
 
 **Analyse GDB :** le tampon local fait 64 octets et l’adresse de retour se trouve **88 octets** après son début. La trame `long_text.tlv` fournit 100 octets, ce qui l’écrase.
 
-![Session GDB](rapport/images/17_gdb.png)
-
 ### Version sécurisée (`safe_parse`)
 
 | Trame | Statut | Résultat |
@@ -172,7 +170,7 @@ Moyenne sur 20 exécutions, avec un lot d’environ 900 000 octets.
 
 ## 📄 Rapport
 
-Le rapport détaillé est disponible en PDF : [`rapport/rapport_SAHIB_Moad.pdf`](rapport/rapport_SAHIB_Moad.pdf). Les sources LaTeX se trouvent dans le même dossier (`main.tex`).
+Le rapport détaillé est disponible en PDF : [`rapport_SAHIB_Moad.pdf`](rapport_SAHIB_Moad.pdf). 
 
 ## ⚠️ Avertissement
 
@@ -180,4 +178,4 @@ Ce dépôt contient du **code volontairement vulnérable**, à but strictement p
 
 ---
 
-⭐ Si ce projet vous a été utile, n’hésitez pas à laisser une étoile ou à me contacter sur [LinkedIn](https://www.linkedin.com/in/VOTRE-IDENTIFIANT).
+⭐ Si ce projet vous a été utile, n’hésitez pas à laisser une étoile ou à me contacter sur [LinkedIn](https://www.linkedin.com/in/sahib-moad).
